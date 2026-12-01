@@ -35,4 +35,4 @@ Measured on the live demo on 30 November 2026 (America/Chicago) with Lighthouse 
 
 ## License
 
-Copyright (c) 2026 Martial Systems LLC. All rights reserved. See [LICENSE](LICENSE). Concept by Martial Web Studios, a Martial Systems LLC studio.
+Copyright (c) 2026 Martial Systems LLC. All rights reserved. See [LICENSE](LICENSE). Concept by Martial Web Studios.
