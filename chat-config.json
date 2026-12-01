@@ -1,28 +1,352 @@
 {
-  "business": "Fenwick Falls Family Medicine",
-  "greeting": "Hi! I can help with office hours, booking, insurance, refills and directions. I can't give medical advice. If this is an emergency, call 911.",
-  "notice": "Emergency? Call 911. Please don't share symptoms or health details here.",
-  "phoneOnly": true,
-  "fallback": "I'm not sure about that one. Please call the office at (219) 555-0142.",
-  "leadAsk": "The front desk can call you back to set that up. Please share just your name and phone number, and no health details.",
-  "leadThanks": "Thanks{name}! On the live site, the front desk would get your name and number and call you back during office hours. If this is an emergency, call 911.",
-  "answers": [
-    {"priority": true, "k": ["emergency", "911", "chest pain", "can't breathe", "cant breathe", "trouble breathing", "stroke", "unconscious", "overdose", "bleeding", "suicid", "kill myself", "crisis", "seizure", "heart attack"], "a": "If this is an emergency, call 911 or go to the nearest emergency room now. In a mental health crisis, call or text 988. Please don't wait for a reply here."},
-    {"priority": true, "k": ["symptom", "fever", "rash", "cough", "dose", "dosage", "should i take", "is it normal", "diagnos", "infection", "side effect", "hurts", "pain in", "swollen", "vomit", "dizzy", "medical advice"], "a": "I can't give medical advice or talk about symptoms in this chat. Please call (219) 555-0142 to speak with our staff, and call before 10 AM for the best chance at a same-day sick visit. If this is an emergency, call 911."},
-    {"k": ["hour", "open", "close", "saturday", "sunday", "evening", "weekend", "when"], "a": "We're open Mon and Wed 7:30 AM to 5 PM, Tue and Thu 7:30 AM to 7 PM, Fri 7:30 AM to 4 PM, and Sat 8 AM to noon. Closed Sundays."},
-    {"k": ["same day", "same-day", "today", "sick visit", "walk in", "walk-in"], "a": "We hold times every day for sick visits. Call (219) 555-0142 as early as you can; before 10 AM gives you the best chance."},
-    {"k": ["new patient", "accepting", "first visit", "become a patient", "sign up"], "a": "We're accepting new patients of all ages, including Medicare. First visits are 40 minutes. Want the front desk to call you to set one up?"},
-    {"k": ["appointment", "book", "schedule", "reschedule"], "a": "You can request an appointment online or call (219) 555-0142. I can also have the front desk call you back: just share your name and phone number."},
-    {"k": ["cancel"], "a": "Please call at least 24 hours ahead, or cancel in the patient portal."},
-    {"k": ["insurance", "medicare", "medicaid", "anthem", "aetna", "cigna", "humana", "united", "self-pay", "self pay", "cost", "price"], "a": "The demo list includes Medicare, Medicare Advantage, Indiana Medicaid, Anthem, UnitedHealthcare, Aetna, Cigna, Humana and CareSource. For coverage questions or self-pay prices, call (219) 555-0142."},
-    {"k": ["refill", "prescription", "pharmacy"], "a": "Ask your pharmacy to send us a request, or send one through the patient portal. Allow 2 business days."},
-    {"k": ["result", "lab", "test"], "a": "Most results show up in the patient portal within 3 business days with a note from your provider. Lab draws are weekday mornings until 11:30 AM."},
-    {"k": ["portal", "login", "sign in", "bill", "pay"], "a": "The patient portal handles messages, results, refills and bill pay. Use the Patient portal link at the top of the page."},
-    {"k": ["where", "address", "location", "direction", "park", "bus"], "a": "We're at 214 Mill Race Road, Suite 110, Fenwick Falls, with a free lot and 4 accessible spaces by the door. Bus route 4 stops at Main Street and Mill Race Road."},
-    {"k": ["child", "kid", "baby", "newborn", "pediatric", "teen"], "a": "Yes. Dr. Abernathy, Dr. Varga and Renee Whitcomb, FNP-C, see patients of every age, from newborns up. Dr. Obi sees adults only."},
-    {"k": ["after hours", "on-call", "on call", "night", "holiday"], "a": "When we're closed, call (219) 555-0142 to reach the on-call provider, who usually calls back within 30 minutes. For emergencies, call 911."},
-    {"k": ["interpret", "spanish", "asl", "language", "wheelchair", "accessib"], "a": "Interpreters are free, in person or by video, including ASL. Dr. Varga speaks Spanish. The office is step-free with an automatic door."},
-    {"k": ["phone", "call", "contact", "fax"], "a": "Call (219) 555-0142. Fax is (219) 555-0143."},
-    {"k": ["hi", "hello", "hey"], "a": "Hi! I can help with hours, booking, insurance, refills or directions. What do you need?"}
-  ]
+ "business": "Fenwick Falls Family Medicine",
+ "greeting": "Hi! I can help with office hours, booking, insurance, refills and directions. I can't give medical advice. If this is an emergency, call 911.",
+ "notice": "Emergency? Call 911. Please don't share symptoms or health details here.",
+ "phoneOnly": true,
+ "fallback": "I'm not sure about that one. Leave your name and number below and the front desk can call you back, or call (219) 555-0142.",
+ "leadAsk": "The front desk can call you back to set that up. Leave just your name and phone number below, with no health details.",
+ "leadThanks": "Thanks{name}! On the live site, the front desk would get your name and number and call you back during office hours. If this is an emergency, call 911.",
+ "answers": [
+  {
+   "priority": true,
+   "k": [
+    "emergency",
+    "911",
+    "chest pain",
+    "can't breathe",
+    "cant breathe",
+    "trouble breathing",
+    "stroke",
+    "unconscious",
+    "overdose",
+    "bleeding",
+    "suicid",
+    "kill myself",
+    "crisis",
+    "seizure",
+    "heart attack"
+   ],
+   "a": "If this is an emergency, call 911 or go to the nearest emergency room now. In a mental health crisis, call or text 988. Please don't wait for a reply here."
+  },
+  {
+   "priority": true,
+   "k": [
+    "symptom",
+    "fever",
+    "rash",
+    "cough",
+    "dose",
+    "dosage",
+    "should i take",
+    "is it normal",
+    "diagnos",
+    "infection",
+    "side effect",
+    "hurts",
+    "pain in",
+    "swollen",
+    "vomit",
+    "dizzy",
+    "medical advice"
+   ],
+   "a": "I can't give medical advice or talk about symptoms in this chat. Please call (219) 555-0142 to speak with our staff, and call before 10 AM for the best chance at a same-day sick visit. If this is an emergency, call 911."
+  },
+  {
+   "k": [
+    "hour",
+    "open",
+    "close",
+    "saturday",
+    "sunday",
+    "evening",
+    "weekend",
+    "when"
+   ],
+   "a": "We're open Mon and Wed 7:30 AM to 5 PM, Tue and Thu 7:30 AM to 7 PM, Fri 7:30 AM to 4 PM, and Sat 8 AM to noon. Closed Sundays."
+  },
+  {
+   "k": [
+    "same day",
+    "same-day",
+    "today",
+    "sick visit",
+    "walk in",
+    "walk-in"
+   ],
+   "a": "We hold times every day for sick visits. Call (219) 555-0142 as early as you can; before 10 AM gives you the best chance."
+  },
+  {
+   "k": [
+    "new patient",
+    "accepting",
+    "first visit",
+    "become a patient",
+    "sign up"
+   ],
+   "a": "We're accepting new patients of all ages, including Medicare. First visits are 40 minutes. See [new patients](./#new-patients)."
+  },
+  {
+   "k": [
+    "appointment",
+    "book",
+    "schedule",
+    "reschedule"
+   ],
+   "a": "You can request an appointment online or call (219) 555-0142. Or leave your name and number below and the front desk will call you back.",
+   "contact": true
+  },
+  {
+   "k": [
+    "cancel"
+   ],
+   "a": "Please call at least 24 hours ahead, or cancel in the patient portal."
+  },
+  {
+   "k": [
+    "insurance",
+    "medicare",
+    "medicaid",
+    "anthem",
+    "aetna",
+    "cigna",
+    "humana",
+    "united"
+   ],
+   "a": "The demo list includes Medicare, Medicare Advantage, Indiana Medicaid, Anthem, UnitedHealthcare, Aetna, Cigna, Humana and CareSource. See [the insurance section](./#insurance) or call (219) 555-0142."
+  },
+  {
+   "k": [
+    "refill",
+    "prescription",
+    "pharmacy"
+   ],
+   "a": "Ask your pharmacy to send us a request, or send one through the patient portal. Allow 2 business days."
+  },
+  {
+   "k": [
+    "result",
+    "lab",
+    "test"
+   ],
+   "a": "Most results show up in the patient portal within 3 business days with a note from your provider. Lab draws are weekday mornings until 11:30 AM."
+  },
+  {
+   "k": [
+    "portal",
+    "login",
+    "sign in",
+    "bill",
+    "pay"
+   ],
+   "a": "The patient portal handles messages, results, refills and bill pay. Use the Patient portal link at the top of the page."
+  },
+  {
+   "k": [
+    "where",
+    "address",
+    "location",
+    "direction",
+    "park",
+    "bus"
+   ],
+   "a": "We're at 214 Mill Race Road, Suite 110, Fenwick Falls, with a free lot and 4 accessible spaces by the door. Bus route 4 stops at Main Street and Mill Race Road. See [location and parking](./#visit)."
+  },
+  {
+   "k": [
+    "child",
+    "kid",
+    "baby",
+    "newborn",
+    "pediatric",
+    "teen"
+   ],
+   "a": "Yes. Dr. Abernathy, Dr. Varga and Renee Whitcomb, FNP-C, see patients of every age, from newborns up. Dr. Obi sees adults only. See [providers](./#providers)."
+  },
+  {
+   "k": [
+    "after hours",
+    "on-call",
+    "on call",
+    "night",
+    "holiday"
+   ],
+   "a": "When we're closed, call (219) 555-0142 to reach the on-call provider, who usually calls back within 30 minutes. For emergencies, call 911."
+  },
+  {
+   "k": [
+    "interpret",
+    "spanish",
+    "asl",
+    "language",
+    "wheelchair",
+    "accessib"
+   ],
+   "a": "Interpreters are free, in person or by video, including ASL. Dr. Varga speaks Spanish. The office is step-free with an automatic door."
+  },
+  {
+   "k": [
+    "provider",
+    "doctor",
+    "dr.",
+    "nurse practitioner",
+    "abernathy",
+    "varga",
+    "obi",
+    "whitcomb"
+   ],
+   "a": "Providers: Claire Abernathy, MD (all ages), Tomas Varga, DO (all ages, sports injuries, English and Spanish), Nkem Obi, MD (adults, waitlist for new patients), and Renee Whitcomb, FNP-C (all ages, most same-day visits). See [providers](./#providers)."
+  },
+  {
+   "k": [
+    "price",
+    "prices",
+    "cost",
+    "how much",
+    "self-pay",
+    "self pay"
+   ],
+   "a": "The site doesn't list prices. A standard self-pay visit is the same price every time, and you're told lab costs before they're drawn. Leave your name and number below for the front desk.",
+   "contact": true
+  },
+  {
+   "k": [
+    "phone",
+    "call",
+    "contact",
+    "fax"
+   ],
+   "a": "Call (219) 555-0142. Fax is (219) 555-0143."
+  },
+  {
+   "k": [
+    "hi",
+    "hello",
+    "hey"
+   ],
+   "a": "Hi! I can help with hours, booking, insurance, refills or directions. What do you need?"
+  }
+ ],
+ "noItem": "I don't see \"{thing}\" listed on this site, so I can't answer that. Leave your name and number below and the front desk can call you back. If this is an emergency, call 911.",
+ "contactTitle": "Request a callback",
+ "contactIntro": "The front desk will call you back during office hours. For emergencies, call 911.",
+ "noteLabel": "Best time to call",
+ "noteHint": "Please don't include symptoms or other health details.",
+ "consent": "By sending, you agree that Fenwick Falls Family Medicine may call you back. Don't include health information here.",
+ "contactThanks": "Thanks{name}! This is a demo, so nothing was sent. On a live site, the front desk would call you back during office hours. If this is an emergency, call 911.",
+ "items": [
+  {
+   "k": [
+    "physical",
+    "checkup",
+    "check-up",
+    "wellness visit",
+    "sports form",
+    "school form",
+    "camp form"
+   ],
+   "a": "Checkups and physicals cover yearly physicals, Medicare wellness visits, and school, sports and camp forms. See [the services section](./#services).",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "vaccine",
+    "vaccination",
+    "shot",
+    "flu shot",
+    "covid",
+    "tetanus",
+    "shingles",
+    "pneumonia",
+    "travel vaccine"
+   ],
+   "a": "Vaccines offered: flu, COVID-19, tetanus, shingles, pneumonia and travel vaccines. Call (219) 555-0142 to book.",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "lab work",
+    "blood draw",
+    "bloodwork",
+    "blood work"
+   ],
+   "a": "Lab work is done on site: blood draws weekday mornings until 11:30 AM.",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "stitches",
+    "wart",
+    "skin tag",
+    "ear wax",
+    "joint injection",
+    "minor procedure"
+   ],
+   "a": "Minor procedures offered: stitches, wart and skin tag removal, ear wax removal and joint injections.",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "video visit",
+    "telehealth",
+    "virtual visit",
+    "online visit"
+   ],
+   "a": "Video visits are for follow-ups, test results and medication checks that don't need an exam.",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "mental health",
+    "counsel",
+    "therapy",
+    "anxiety",
+    "stress",
+    "sleep"
+   ],
+   "a": "Mental health check-ins help with stress, low mood, anxiety and sleep, with referrals to counselors nearby. In a crisis, call or text 988.",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "women's health",
+    "pap",
+    "birth control",
+    "mammogram",
+    "prenatal"
+   ],
+   "a": "Women's health covers Pap tests and birth control, with referrals for mammograms and prenatal care.",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "diabetes",
+    "blood pressure",
+    "cholesterol",
+    "asthma",
+    "thyroid",
+    "ongoing condition",
+    "chronic"
+   ],
+   "a": "The practice does regular follow-up for diabetes, blood pressure, cholesterol, asthma and thyroid conditions. For questions about your own care, please call (219) 555-0142.",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  },
+  {
+   "k": [
+    "office visit",
+    "self-pay visit",
+    "standard visit"
+   ],
+   "a": "A standard self-pay visit is the same price every time, per the site, but the amount isn't listed. See [the insurance section](./#insurance).",
+   "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
+  }
+ ],
+ "stop": [
+  "visit",
+  "visits",
+  "appointment",
+  "appointments",
+  "office",
+  "see",
+  "seen"
+ ]
 }
