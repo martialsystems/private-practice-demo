@@ -62,7 +62,11 @@
     "weekend",
     "when"
    ],
-   "a": "We're open Mon and Wed 7:30 AM to 5 PM, Tue and Thu 7:30 AM to 7 PM, Fri 7:30 AM to 4 PM, and Sat 8 AM to noon. Closed Sundays."
+   "a": "We're open Mon and Wed 7:30 AM to 5 PM, Tue and Thu 7:30 AM to 7 PM, Fri 7:30 AM to 4 PM, and Sat 8 AM to noon. Closed Sundays.",
+   "n": {
+    "q": "Want to request an appointment?",
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+   }
   },
   {
    "k": [
@@ -73,7 +77,11 @@
     "walk in",
     "walk-in"
    ],
-   "a": "We hold times every day for sick visits. Call (219) 555-0142 as early as you can; before 10 AM gives you the best chance."
+   "a": "We hold times every day for sick visits. Call (219) 555-0142 as early as you can; before 10 AM gives you the best chance.",
+   "n": {
+    "q": "Want to request an appointment online instead?",
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+   }
   },
   {
    "k": [
@@ -83,7 +91,11 @@
     "become a patient",
     "sign up"
    ],
-   "a": "We're accepting new patients of all ages, including Medicare. First visits are 40 minutes. See [new patients](./#new-patients)."
+   "a": "We're accepting new patients of all ages, including Medicare. First visits are 40 minutes. See [new patients](./#new-patients).",
+   "n": {
+    "q": "Want to request a first visit?",
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+   }
   },
   {
    "k": [
@@ -112,7 +124,11 @@
     "humana",
     "united"
    ],
-   "a": "The demo list includes Medicare, Medicare Advantage, Indiana Medicaid, Anthem, UnitedHealthcare, Aetna, Cigna, Humana and CareSource. See [the insurance section](./#insurance) or call (219) 555-0142."
+   "a": "The demo list includes Medicare, Medicare Advantage, Indiana Medicaid, Anthem, UnitedHealthcare, Aetna, Cigna, Humana and CareSource. See [the insurance section](./#insurance) or call (219) 555-0142.",
+   "n": {
+    "q": "Want to see the full insurance list?",
+    "y": "Here it is: [the insurance section](./#insurance). Call (219) 555-0142 to confirm your plan."
+   }
   },
   {
    "k": [
@@ -120,7 +136,11 @@
     "prescription",
     "pharmacy"
    ],
-   "a": "Ask your pharmacy to send us a request, or send one through the patient portal. Allow 2 business days."
+   "a": "Ask your pharmacy to send us a request, or send one through the patient portal. Allow 2 business days.",
+   "n": {
+    "q": "Want the patient portal link?",
+    "y": "Here it is: [the patient portal](portal.html)."
+   }
   },
   {
    "k": [
@@ -149,7 +169,11 @@
     "park",
     "bus"
    ],
-   "a": "We're at 214 Mill Race Road, Suite 110, Fenwick Falls, with a free lot and 4 accessible spaces by the door. Bus route 4 stops at Main Street and Mill Race Road. See [location and parking](./#visit)."
+   "a": "We're at 214 Mill Race Road, Suite 110, Fenwick Falls, with a free lot and 4 accessible spaces by the door. Bus route 4 stops at Main Street and Mill Race Road. See [location and parking](./#visit).",
+   "n": {
+    "q": "Want our hours too?",
+    "y": "We're open Mon and Wed 7:30 AM to 5 PM, Tue and Thu 7:30 AM to 7 PM, Fri 7:30 AM to 4 PM, and Sat 8 AM to noon. Closed Sundays."
+   }
   },
   {
    "k": [
@@ -160,7 +184,11 @@
     "pediatric",
     "teen"
    ],
-   "a": "Yes. Dr. Abernathy, Dr. Varga and Renee Whitcomb, FNP-C, see patients of every age, from newborns up. Dr. Obi sees adults only. See [providers](./#providers)."
+   "a": "Yes. Dr. Abernathy, Dr. Varga and Renee Whitcomb, FNP-C, see patients of every age, from newborns up. Dr. Obi sees adults only. See [providers](./#providers).",
+   "n": {
+    "q": "Want to request an appointment?",
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+   }
   },
   {
    "k": [
@@ -194,7 +222,11 @@
     "obi",
     "whitcomb"
    ],
-   "a": "Providers: Claire Abernathy, MD (all ages), Tomas Varga, DO (all ages, sports injuries, English and Spanish), Nkem Obi, MD (adults, waitlist for new patients), and Renee Whitcomb, FNP-C (all ages, most same-day visits). See [providers](./#providers)."
+   "a": "Providers: Claire Abernathy, MD (all ages), Tomas Varga, DO (all ages, sports injuries, English and Spanish), Nkem Obi, MD (adults, waitlist for new patients), and Renee Whitcomb, FNP-C (all ages, most same-day visits). See [providers](./#providers).",
+   "n": {
+    "q": "Want to request an appointment?",
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+   }
   },
   {
    "k": [
