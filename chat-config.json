@@ -3,7 +3,7 @@
  "greeting": "Hi! I can help with office hours, booking, insurance, refills and directions. I can't give medical advice. If this is an emergency, call 911.",
  "notice": "Emergency? Call 911. Please don't share symptoms or health details here.",
  "phoneOnly": true,
- "fallback": "I'm not sure about that one. Leave your name and number below and the front desk can call you back, or call (219) 555-0142.",
+ "fallback": "I'm not sure about that one. Leave your name and number below and the front desk can call you back, or call (219) 207-2847.",
  "leadAsk": "The front desk can call you back to set that up. Leave just your name and phone number below, with no health details.",
  "leadThanks": "Thanks{name}! On the live site, the front desk would get your name and number and call you back during office hours. If this is an emergency, call 911.",
  "answers": [
@@ -49,7 +49,7 @@
     "dizzy",
     "medical advice"
    ],
-   "a": "I can't give medical advice or talk about symptoms in this chat. Please call (219) 555-0142 to speak with our staff, and call before 10 AM for the best chance at a same-day sick visit. If this is an emergency, call 911."
+   "a": "I can't give medical advice or talk about symptoms in this chat. Please call (219) 207-2847 to speak with our staff, and call before 10 AM for the best chance at a same-day sick visit. If this is an emergency, call 911."
   },
   {
    "k": [
@@ -65,7 +65,7 @@
    "a": "We're open Mon and Wed 7:30 AM to 5 PM, Tue and Thu 7:30 AM to 7 PM, Fri 7:30 AM to 4 PM, and Sat 8 AM to noon. Closed Sundays.",
    "n": {
     "q": "Want to request an appointment?",
-    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 207-2847."
    }
   },
   {
@@ -77,10 +77,10 @@
     "walk in",
     "walk-in"
    ],
-   "a": "We hold times every day for sick visits. Call (219) 555-0142 as early as you can; before 10 AM gives you the best chance.",
+   "a": "We hold times every day for sick visits. Call (219) 207-2847 as early as you can; before 10 AM gives you the best chance.",
    "n": {
     "q": "Want to request an appointment online instead?",
-    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 207-2847."
    }
   },
   {
@@ -94,7 +94,7 @@
    "a": "We're accepting new patients of all ages, including Medicare. First visits are 40 minutes. See [new patients](./#new-patients).",
    "n": {
     "q": "Want to request a first visit?",
-    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 207-2847."
    }
   },
   {
@@ -104,7 +104,7 @@
     "schedule",
     "reschedule"
    ],
-   "a": "You can request an appointment online or call (219) 555-0142. Or leave your name and number below and the front desk will call you back.",
+   "a": "You can request an appointment online or call (219) 207-2847. Or leave your name and number below and the front desk will call you back.",
    "contact": true
   },
   {
@@ -124,10 +124,10 @@
     "humana",
     "united"
    ],
-   "a": "The demo list includes Medicare, Medicare Advantage, Indiana Medicaid, Anthem, UnitedHealthcare, Aetna, Cigna, Humana and CareSource. See [the insurance section](./#insurance) or call (219) 555-0142.",
+   "a": "The demo list includes Medicare, Medicare Advantage, Indiana Medicaid, Anthem, UnitedHealthcare, Aetna, Cigna, Humana and CareSource. See [the insurance section](./#insurance) or call (219) 207-2847.",
    "n": {
     "q": "Want to see the full insurance list?",
-    "y": "Here it is: [the insurance section](./#insurance). Call (219) 555-0142 to confirm your plan."
+    "y": "Here it is: [the insurance section](./#insurance). Call (219) 207-2847 to confirm your plan."
    }
   },
   {
@@ -187,7 +187,7 @@
    "a": "Yes. Dr. Abernathy, Dr. Varga and Renee Whitcomb, FNP-C, see patients of every age, from newborns up. Dr. Obi sees adults only. See [providers](./#providers).",
    "n": {
     "q": "Want to request an appointment?",
-    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 207-2847."
    }
   },
   {
@@ -198,7 +198,7 @@
     "night",
     "holiday"
    ],
-   "a": "When we're closed, call (219) 555-0142 to reach the on-call provider, who usually calls back within 30 minutes. For emergencies, call 911."
+   "a": "When we're closed, call (219) 207-2847 to reach the on-call provider, who usually calls back within 30 minutes. For emergencies, call 911."
   },
   {
    "k": [
@@ -225,7 +225,7 @@
    "a": "Providers: Claire Abernathy, MD (all ages), Tomas Varga, DO (all ages, sports injuries, English and Spanish), Nkem Obi, MD (adults, waitlist for new patients), and Renee Whitcomb, FNP-C (all ages, most same-day visits). See [providers](./#providers).",
    "n": {
     "q": "Want to request an appointment?",
-    "y": "You can request one on [the appointment page](appointment.html) or call (219) 555-0142."
+    "y": "You can request one on [the appointment page](appointment.html) or call (219) 207-2847."
    }
   },
   {
@@ -247,7 +247,7 @@
     "contact",
     "fax"
    ],
-   "a": "Call (219) 555-0142. Fax is (219) 555-0143."
+   "a": "Call (219) 207-2847. Fax is (219) 207-2847."
   },
   {
    "k": [
@@ -291,7 +291,7 @@
     "pneumonia",
     "travel vaccine"
    ],
-   "a": "Vaccines offered: flu, COVID-19, tetanus, shingles, pneumonia and travel vaccines. Call (219) 555-0142 to book.",
+   "a": "Vaccines offered: flu, COVID-19, tetanus, shingles, pneumonia and travel vaccines. Call (219) 207-2847 to book.",
    "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
   },
   {
@@ -359,7 +359,7 @@
     "ongoing condition",
     "chronic"
    ],
-   "a": "The practice does regular follow-up for diabetes, blood pressure, cholesterol, asthma and thyroid conditions. For questions about your own care, please call (219) 555-0142.",
+   "a": "The practice does regular follow-up for diabetes, blood pressure, cholesterol, asthma and thyroid conditions. For questions about your own care, please call (219) 207-2847.",
    "noPrice": "The site doesn't list prices. It says a standard self-pay visit is the same price every time and that you're told the cost of labs before they're drawn. Leave your name and number below and the front desk can call you."
   },
   {
